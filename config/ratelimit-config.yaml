@@ -1,0 +1,6 @@
+domain: ratelimit
+descriptors:
+  - key: rate-limiter-key
+    rate_limit:
+      unit: second
+      requests_per_unit: 100
