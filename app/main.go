@@ -54,7 +54,6 @@ func main() {
 			rejected++
 		}
 
-		// Pequeno delay para não sobrecarregar o sistema
 		if i%1000 == 0 {
 			time.Sleep(10 * time.Millisecond)
 		}
